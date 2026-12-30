@@ -1,0 +1,28 @@
+baseURL = "https://example.com/"
+locale = "zh-cn"
+title = "我的博客"
+theme = "PaperMod"
+
+[params]
+  author = "你的名字"
+  description = "一个记录思考的地方"
+
+  [params.homeInfoParams]
+    Title = "你好，欢迎来到我的博客"
+    Content = "这里记录我的学习与思考。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/你的用户名"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 20
